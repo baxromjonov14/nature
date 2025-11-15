@@ -1,0 +1,46 @@
+@use './fonts.scss';
+
+* {
+    font-family: "Fustat";
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1110px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+    background-color: unset;
+    border: none;
+    transition: 0.1s;
+
+    &:active {
+        transform: scale(0.9);
+        opacity: 0.8;
+    }
+}
+
+body {
+    background-color: black;
+}
+
+.title {
+    font-weight: 500;
+    font-size: 48px;
+    color: #93EBDD;
+
+}

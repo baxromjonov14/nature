@@ -1,0 +1,327 @@
+@use './common.scss';
+
+.nav {
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+
+    &_box {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 2px 0;
+    }
+
+    &_list {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 57px;
+    }
+
+    &_link {
+        font-weight: 500;
+        font-size: 16px;
+        color: #fff;
+
+    }
+
+    &_tel {
+        font-weight: 400;
+        font-size: 16px;
+        color: #fff;
+    }
+
+    &_line {
+        border: solid #fff;
+        transform: scaleY(0.2);
+    }
+
+}
+
+.intro {
+    height: 100vh;
+    width: 100%;
+    background-image: url(../images/bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    &_box {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+        height: 100vh;
+        gap: 30px;
+
+        &_title {
+            margin-top: 200px;
+            font-weight: 500;
+            font-size: 90px;
+            color: #fff;
+        }
+
+        &_text {
+            font-weight: 300;
+            font-size: 32px;
+            color: #F3F3F3;
+        }
+
+        &_btn {
+            padding: 23px 84px;
+            font-weight: 700;
+            font-size: 16px;
+            border: 2px solid #A4CCD2;
+            border-image-slice: 1;
+            backdrop-filter: blur(2px);
+            border-radius: 40px;
+            color: #93EBDD;
+        }
+    }
+}
+
+.about {
+    position: relative;
+
+    &_box {
+        margin-top: 140px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &_left {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        &_title {
+            font-weight: 300;
+            font-size: 20px;
+            color: #F3F3F3;
+        }
+
+        &_text {
+            width: 361px;
+            font-weight: 400;
+            font-size: 16px;
+            color: #fff;
+        }
+
+        &_button {
+            background: rgba(255, 255, 255, 0.103);
+            padding: 23px 89px;
+            border: 2px solid #A4CCD2;
+            border-radius: 40px;
+            font-weight: 700;
+            font-size: 16px;
+            color: #93EBDD;
+        }
+    }
+
+    margin-bottom: 140px;
+}
+
+.shadow {
+    z-index: -1;
+    position: absolute;
+    top: -350px;
+    left: -50px;
+}
+
+.gallery {
+    &_box {
+        margin-top: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    &_images {
+        display: flex;
+        gap: 10px;
+
+        &_right {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+    }
+}
+
+.products {
+    position: relative;
+    margin-top: 140px;
+    display: flex;
+    flex-direction: column;
+
+    &_our {
+        font-weight: 300;
+        font-size: 20px;
+        color: #F3F3F3;
+        margin-bottom: 20px;
+    }
+
+    &_title {
+        font-weight: 500;
+        font-size: 48px;
+        color: #93EBDD;
+        width: 100px;
+        line-height: 42px;
+    }
+}
+
+.product {
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+
+    &_right {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        align-items: end;
+
+        &_title {
+            font-weight: 400;
+            font-size: 24px;
+            color: #93EBDD;
+        }
+
+        &_text {
+            font-weight: 300;
+            font-size: 16px;
+            color: #B5B5B5;
+        }
+
+        &_btn {
+            padding: 23px 65px;
+            font-weight: 400;
+            font-size: 16px;
+            border: 2px solid #A4CCD2;
+            border-image-slice: 1;
+            backdrop-filter: blur(2px);
+            border-radius: 40px;
+            color: #93EBDD;
+        }
+    }
+}
+
+.shadow2 {
+    position: absolute;
+    top: -300px;
+}
+
+.shadow3 {
+    z-index: -1;
+    position: absolute;
+    top: -400px;
+}
+
+.shadow4 {
+    z-index: -1;
+    position: absolute;
+    right: -100px;
+    top: -100px;
+}
+
+.contacts {
+    margin-top: 140px;
+    position: relative;
+
+    &_box {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &_left {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        &_number {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            &_title {
+                font-weight: 400;
+                font-size: 20px;
+                color: #93EBDD;
+            }
+
+            &_text {
+                font-weight: 400;
+                font-size: 16px;
+                color: #B5B5B5;
+                list-style: revert;
+            }
+        }
+
+        &_net {
+            display: flex;
+            gap: 40px;
+            margin-top: -50px;
+        }
+
+    }
+
+    &_title {
+        font-weight: 300;
+        font-size: 20px;
+        color: #F3F3F3;
+    }
+}
+
+.footer {
+    margin-top: 140px;
+    height: 447px;
+    background-color: #101010;
+    display: flex;
+    align-items: center;
+
+    &_box {
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+    }
+
+    &_left {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        list-style: none;
+
+        &_link {
+            font-weight: 400;
+            font-size: 16px;
+            color: #93EBDD;
+        }
+    }
+
+    &_center {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+
+        &_tel {
+            font-weight: 400;
+            font-size: 16px;
+            color: #fff;
+        }
+    }
+    &_right{
+        display: flex;
+        flex-direction: column;
+        &_img{
+            margin-top: 20px;
+            display: flex;
+            gap: 40px;
+        }
+    }
+}
+li{
+    color: #fff;
+}
